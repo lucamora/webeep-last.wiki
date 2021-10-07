@@ -1,6 +1,3 @@
-# WeBeep Last Edit
-## Download links
-
 ### Chrome/Brave/Edge/Opera
 - Install from the [Chrome Web Store](https://chrome.google.com/webstore/detail/webeep-last-edit/dkjjhalmlefdamfejakjcgfjifhdbkeo)
 
